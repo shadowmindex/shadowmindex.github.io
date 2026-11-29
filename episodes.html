@@ -87,7 +87,6 @@ fetch('episodes.json?v=' + Date.now())
         ${ep.audioUrl ? `<audio controls preload="none" src="${ep.audioUrl}"></audio>` : ''}
         <div class="btn-row">
           ${ep.youtubeUrl ? `<a class="btn btn-primary" href="${ep.youtubeUrl}" target="_blank" rel="noopener">Watch on YouTube</a>` : ''}
-          ${ep.audioUrl ? `<a class="btn" href="${ep.audioUrl}" target="_blank" rel="noopener">Download MP3</a>` : ''}
         </div>
       </article>
     `).join('');
