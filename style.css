@@ -275,3 +275,22 @@ footer {
   border: none !important;
   box-shadow: none !important;
 }
+
+/* Episode pages (added 2026-12-11) */
+.ep-video { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--border); background: #000; margin: 8px 0 28px; cursor: pointer; }
+.ep-video img, .ep-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+.ep-video .play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 76px; height: 54px;
+  border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; }
+.ep-video .play::after { content: ""; border-style: solid; border-width: 12px 0 12px 20px; border-color: transparent transparent transparent #fff; margin-left: 4px; }
+.ep-body { max-width: 760px; }
+.ep-body h2 { font-size: 1.35rem; margin: 36px 0 12px; }
+.ep-body h3 { font-size: 1.08rem; margin: 26px 0 8px; color: var(--text); }
+.ep-body p { margin-bottom: 14px; color: #d1d5db; }
+.ep-body ol, .ep-body ul { margin: 0 0 14px 22px; color: #d1d5db; }
+.ep-quote { border-left: 3px solid var(--gold); padding: 10px 16px; margin: 16px 0; background: var(--surface); border-radius: 0 8px 8px 0; }
+.ep-quote p { margin: 0 0 6px; font-style: italic; color: var(--text); }
+.ep-quote cite { font-size: 0.88rem; color: var(--muted); font-style: normal; }
+.ep-note { font-size: 0.88rem; color: var(--muted); }
+.card-link { display: inline-block; margin-top: 6px; color: #fca5a5; font-weight: 600; font-size: 0.93rem; }
+.card-link:hover { text-decoration: underline; }
